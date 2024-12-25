@@ -13,30 +13,22 @@ Key Features:
 * Connectivity: 
   * USB 2.0 via USB-C connector
   * 1x Serial port (UART, I2C) with 3.3V @ 125mA power output
-  * 2x 6-lane GPIO ports configurable as:
-  * Digital I/O
+  * 2x 6-lane GPIO ports with 3.3V @ 300mA each and configurable as:
+    * Digital I/O
     * SPI
     * UART
     * USART
     * I2C
     * TC 
     * TCC
+* Analog I/O routed to 3.5mm audio jack.
+* Power:
+  * External power supply via USB-C
+  * Battery options:
+    * 20mm x 60mm LIPO battery with onboard charger
+    * 16850 battery socket with onboard charger
 
+![rimer_block_diagram](https://github.com/user-attachments/assets/ab160a47-5efa-48b6-89f8-82736dbecb8c)
 
-
-
-
-Power:
-
-External power supply via USB-C
-
-Battery options:
-
-20mm x 60mm LIPO battery with onboard charger
-
-16850 battery socket with onboard charger
-
-
-[rimer_block_diagram.pdf](https://github.com/user-attachments/files/18242744/rimer_block_diagram.pdf)
 
 
