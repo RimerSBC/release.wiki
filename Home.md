@@ -1,4 +1,5 @@
 # Rimer SPC Single Board Computer
+![Rimer_standatd_kbd](https://github.com/user-attachments/assets/436c0119-ff90-4918-8f22-96e86a84afa7)
 
 The Rimer SPC is a feature-rich single-board computer built around the powerful Microchip ATSAMD51J20A microcontroller. I used it to fast Cortex-M4 applications development and a powerful tool for serial protocol evaluations. It was also used to write and experiment with a BASIC language interpreter and ZX Spectrum 48 emulator. The system is robust enough to run games, so I plan to port DOOM II and probably other DOS-era games. This documentation overviews the board's specifications, peripherals, and capabilities. The following topics refer to the software documentation as well.
 
