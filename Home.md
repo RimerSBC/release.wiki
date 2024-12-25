@@ -29,6 +29,9 @@ Key Features:
     * 20mm x 60mm LIPO battery with onboard charger
     * 16850 battery socket with onboard charger
 
+## Block diagram
+POWER - The power entry block contains a USB-C power + data connector, LiPo battery charger, battery connector, reverse polarity protection, and internal circuit power supplies.
+ 
 ![rimer_block_diagram](https://github.com/user-attachments/assets/ab160a47-5efa-48b6-89f8-82736dbecb8c)
 
 
