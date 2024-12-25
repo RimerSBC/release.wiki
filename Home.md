@@ -1,4 +1,4 @@
-# Rimer SPC Single Board Computer
+# Rimer SBC Single Board Computer
 ![Rimer_standatd_kbd](https://github.com/user-attachments/assets/436c0119-ff90-4918-8f22-96e86a84afa7)
 
 The Rimer SPC is a feature-rich single-board computer built around the powerful Microchip ATSAMD51J20A microcontroller. I used it to fast Cortex-M4 applications development and a powerful tool for serial protocol evaluations. It was also used to write and experiment with a BASIC language interpreter and ZX Spectrum 48 emulator. The system is robust enough to run games, so I plan to port DOOM II and probably other DOS-era games. This documentation overviews the board's specifications, peripherals, and capabilities. The following topics refer to the software documentation as well.
@@ -30,7 +30,13 @@ Key Features:
     * 16850 battery socket with onboard charger
 
 ## Block diagram
+
 POWER - The power entry block contains a USB-C power + data connector, LiPo battery charger, battery connector, reverse polarity protection, and internal circuit power supplies.
+
+DISPLAY - ST7789V2/ILI9341 based LCD interface. High-speed SPI lines get deserialized and drive parallel data to the LCD controller through a 40-pin 0.5mm FFC connector, reaching a 60 fps rate. IPS TFT 3.2 inch LCD Display is used for better performance.
+
+KEYBOARD - It is a 40 mechanical switches ([Kailh low-profile choco](http://www.kailh.com/en/Products/Ks/CS/320.html)) keyboard, originally laid out to be compatible with ZX Spectrum layout. Default stickers have more common secondary character sets but can be easily customized.
+  
  
 ![rimer_block_diagram](https://github.com/user-attachments/assets/ab160a47-5efa-48b6-89f8-82736dbecb8c)
 
