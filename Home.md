@@ -11,16 +11,16 @@ Key Features:
 * Storage: SD card slot,64KB I2C EEPROM
 * Audio: Onboard speaker
 * Connectivity: 
->* USB 2.0 via USB-C connector
->* 1x Serial port (UART, I2C) with 3.3V @ 125mA power output
->* 2x 6-lane GPIO ports configurable as:
->* Digital I/O
-* > SPI
-* > UART
-* > USART
-* > I2C
-* > TC 
-* > TCC
+  * USB 2.0 via USB-C connector
+  * 1x Serial port (UART, I2C) with 3.3V @ 125mA power output
+  * 2x 6-lane GPIO ports configurable as:
+  * Digital I/O
+    * SPI
+    * UART
+    * USART
+    * I2C
+    * TC 
+    * TCC
 
 
 
@@ -36,6 +36,7 @@ Battery options:
 
 16850 battery socket with onboard charger
 
-![rimer_block_diagram](https://github.com/user-attachments/assets/04ecf99f-a530-4a24-b0ac-b6c79b585926)
+
+[rimer_block_diagram.pdf](https://github.com/user-attachments/files/18242744/rimer_block_diagram.pdf)
 
 
