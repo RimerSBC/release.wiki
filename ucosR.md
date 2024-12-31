@@ -17,7 +17,7 @@ Each interface is given a unique name, which can be selected by typing "name" fo
         sys>sd:
         sd>
 
-Each interface includes a dedicated help command that provides guidance on its functions. This can be invoked simply by typing '?' and pressing Enter. 
+Each interface includes a dedicated help command that guides its functions. Use "help" or type '?' and press Enter. 
 
         sys>help
         [ sys ]
