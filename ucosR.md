@@ -4,7 +4,15 @@ ucosR is a minimalistic operating system based on [FreeRTOS](https://www.freerto
 
 The system is compiled separately to allow for the addition of a custom FW without the necessity of compiling all Rimer FW interfaces.
 ## Interfaces
-Rshell controls devices through "software modules or groups" known as ***interfaces***. These interfaces allow for organized management and interaction with various hardware functions. Each interface is given a unique name, which can be selected by typing "name" in the command line.
+Rshell controls devices through "software modules or groups" known as ***interfaces***. These interfaces allow for organized management and interaction with various hardware functions. Users can get a list of all available interfaces by command "iface":
+
+        sys>iface
+         sys : System hardware control
+         utl : Command line utility
+         sd : SD card FAT control
+         ...
+
+Each interface is given a unique name, which can be selected by typing "name" followed by the colon in the command line.
 
         sys>sd:
         sd>
