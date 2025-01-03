@@ -8,7 +8,7 @@
 
 The Linked-List File System (LLFS) is a compact file system designed for storage media with a capacity of up to 64KB, utilizing a 256-byte block size. This system is particularly suitable for environments with limited storage requirements, such as embedded systems.
 
-![llfs drawio](https://github.com/user-attachments/assets/d585fdfd-da24-4a73-b1fe-74548c403b55)
+![llfs drawio](https://github.com/user-attachments/assets/45d54f09-8fc6-47e0-bb32-8f48b230e5b0)
 
 ## Key Features of LLFS:
 
