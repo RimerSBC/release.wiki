@@ -30,6 +30,7 @@ The Rimer SPC is a feature-rich single-board computer built around the powerful 
     * 16850 battery socket with onboard charger
 
 ## Block diagram
+![rimer_block_diagram](https://github.com/user-attachments/assets/ab160a47-5efa-48b6-89f8-82736dbecb8c)
 
 POWER - The power entry block contains a USB-C power + data connector, LiPo battery charger, battery connector, reverse polarity protection, and internal circuit power supplies.
 
@@ -41,9 +42,8 @@ ANALOG IO - Contains an amplified 700mW speaker output, buffered analog input an
   
 DIGITAL IO - Set of configurable IO pins, current limited power outputs and an SD card socket.
 
-MCU - The main Cortex-M4 microcontroller running at 120MHz, 64KB EEPROM for an llfs storage, and a TWI programming port. 
+MCU - The main Cortex-M4 microcontroller running at 120MHz, 64KB EEPROM for [llfs](https://github.com/RimerSBC/release/wiki/LLFS) storage, and a TWI programming port. 
 
-![rimer_block_diagram](https://github.com/user-attachments/assets/ab160a47-5efa-48b6-89f8-82736dbecb8c)
 
 
 
