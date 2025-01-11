@@ -2,8 +2,6 @@
 
 **Created by:** Sergey Sanders
 
-**Contact:** [sergey@sesadesign.com](mailto:sergey@sesadesign.com)
-
 **Company:** [Sesa Design Inc](http://www.sesadesign.com)
 
 The Linked-List File System (LLFS) is a compact file system designed for storage media with a capacity of up to 64KB, utilizing a 256-byte block size. This system is particularly suitable for environments with limited storage requirements, such as embedded systems.
