@@ -30,8 +30,7 @@ The Rimer SPC is a feature-rich single-board computer built around the powerful 
     * 16850 battery socket with onboard charger
 
 ## Block diagram
---!-[rimer_block_diagram](https://github.com/user-attachments/assets/ab160a47-5efa-48b6-89f8-82736dbecb8c)
-![Rimer_block_diagram](https://github.com/user-attachments/assets/fa1bc412-4d2b-44ad-9507-a57ba802ac3c)
+![rimer_block_diagram](https://github.com/user-attachments/assets/f6367225-0c9c-4bf4-972a-6bf9ca003d1c)
 
 
 POWER - The power entry block contains a USB-C power + data connector, LiPo battery charger, battery connector, reverse polarity protection, and internal circuit power supplies.
