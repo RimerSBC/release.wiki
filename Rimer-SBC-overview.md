@@ -36,16 +36,16 @@ The Rimer SPC is a feature-rich single-board computer built around the powerful 
 POWER - The power entry block contains a USB-C power + data connector, LiPo battery charger, battery connector, reverse polarity protection, and internal circuit power supplies.
 
 DISPLAY - ST7789V2/ILI9341 based LCD interface. High-speed SPI lines are deserialized and drive parallel data to the LCD controller through a 40-pin 0.5mm FFC connector, reaching a 60 fps rate. For better performance, an IPS TFT 3.2-inch LCD Display is used.
+
 ![Rimer_LCD](https://github.com/user-attachments/assets/380c57fc-3fe8-4ee6-8dbc-8f5131f7777e)
 
-
-KEYBOARD—It is a 40-switch mechanical keyboard (Kailh low-profile choco) originally designed to be compatible with the ZX Spectrum layout. The default stickers have more common secondary character sets but can be easily customized.
+KEYBOARD—It is a 40-switch mechanical keyboard (Kailh low-profile Choco) originally designed to be compatible with the ZX Spectrum layout. The default stickers have more common secondary character sets but can be easily customized. The keyboard is scanned by an I2C GPIO expander and connected to the microcontroller by the I2C bus
 
 ANALOG IO - Contains an amplified 700mW speaker output, buffered analog input and output routed to a 3.5mm audio jack.
   
 DIGITAL IO - Set of configurable IO pins, current limited power outputs and an SD card socket.
 
-MCU - The main Cortex-M4 microcontroller running at 120MHz, 64KB EEPROM for [llfs](https://github.com/RimerSBC/release/wiki/LLFS) storage, and a TWI programming port. 
+MCU - The main Cortex-M4 microcontroller running at 120MHz, 64KB EEPROM for [llfs](https://github.com/RimerSBC/release/wiki/LLFS) storage, and a TWI programming port. Two SERCOMs routed to the 2.54mm 8 pin headers each.
 
 
 
