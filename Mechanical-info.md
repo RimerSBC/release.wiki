@@ -1,3 +1,9 @@
 The Rimer SBC measures 20cm in length and 14cm in height with a PCB thickness of 1.6 mm.
-![rimer-Mech_Layout_y](https://github.com/user-attachments/assets/63df1c29-b8b0-46c0-9125-4583e7e675e5)
-![rimer-F_Silkscreen_y](https://github.com/user-attachments/assets/b9d3d15b-c66e-462e-a93a-cb02f3010bbb)
+
+[rimer-Mech_Layout.pdf](https://github.com/user-attachments/files/18933942/rimer-Mech_Layout.pdf)
+
+![rimer-Mech_Layout_w](https://github.com/user-attachments/assets/adb00474-6f5b-405e-b43f-fb98bc150e11)
+
+[rimer-F_Silkscreen.pdf](https://github.com/user-attachments/files/18933945/rimer-F_Silkscreen.pdf)
+
+![rimer-F_Silkscreen_w](https://github.com/user-attachments/assets/6b66a9a4-03c0-4de2-9980-f26b275c7b66)
