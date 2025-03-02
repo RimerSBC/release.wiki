@@ -1,5 +1,5 @@
 # ucosR - Microcontroller operating system for Rimer SBC
-ucosR is a minimalistic operating system based on [FreeRTOS](https://www.freertos.org/) kernel with a complete board support package and controlled by a console shell (rshell).
+[ucosR](https://github.com/RimerSBC/ucosR) is a minimalistic operating system based on [FreeRTOS](https://www.freertos.org/) kernel with a complete board support package and controlled by a console shell (rshell).
 The ucosR is compiled separately to allow for the addition of a custom FW without the necessity of compiling all Rimer FW interfaces.
 ## Interfaces
 Rshell controls devices through "software modules or groups" known as ***interfaces***. These interfaces allow for organized management and interaction with various hardware functions. Users can get a list of all available interfaces by command "iface":
