@@ -22,19 +22,20 @@
  * ---------------------------------------------------------------------------*/
 
 # Block Diagram
-![rimer](https://github.com/user-attachments/assets/3feb5c96-f506-43a5-b941-21f4b0a11b7f)
+![rimer](https://github.com/user-attachments/assets/99f756af-c6d6-4eef-9852-3ff84584ec0b)
 # MCU
-![rimer-MCU](https://github.com/user-attachments/assets/880fe24f-2c8f-4efa-af9a-2c8f377c013b)
+![rimer-MCU](https://github.com/user-attachments/assets/1a616c8a-b1bc-446c-baef-ad41b932035a)
 # Display
-![rimer-DISPLAY](https://github.com/user-attachments/assets/51e9f9a9-2dbb-4fa6-a1f8-52ef99bc3851)
+![rimer-DISPLAY](https://github.com/user-attachments/assets/c24904ef-1387-438a-8a3a-64824d82cb4c)
 # Keyboard
-![rimer-KEYBOARD](https://github.com/user-attachments/assets/51f4aa16-c850-4e56-88d1-0f04d88f724f)
+![rimer-KEYBOARD](https://github.com/user-attachments/assets/55e0331d-2fd0-43c0-b227-58ee52905cd4)
 # Digital IO
-![rimer-DIGITAL IO](https://github.com/user-attachments/assets/90ce0921-d884-4b72-b15d-d6aa8e01442b)
+![rimer-DIGITAL IO](https://github.com/user-attachments/assets/4a975bbb-2341-4cf1-b956-76ef04a06470)
 # Analog IO
-![rimer-ANALOG IO](https://github.com/user-attachments/assets/a75ff62a-91bd-4606-9452-15f48ec6be0b)
+![rimer-ANALOG IO](https://github.com/user-attachments/assets/c9d8ab3e-5f4d-4ddc-b145-903056899a81)
 # Power
-![rimer-POWER](https://github.com/user-attachments/assets/12e7d96c-01ff-42fd-ac70-07f884a352f9)
+![rimer-POWER](https://github.com/user-attachments/assets/78a22f6b-31a5-469a-a749-90527db0ddea)
+
 
 
 
