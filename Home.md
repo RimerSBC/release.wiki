@@ -4,6 +4,7 @@
 
 The Rimer SBC is a feature-rich single-board computer built around the powerful Microchip ATSAMD51J20A microcontroller. I used it to fast Cortex-M4 applications development and a powerful tool for serial protocol evaluations. It was also used to write and experiment with a BASIC language interpreter and ZX Spectrum 48 emulator. The system is robust enough to run games, so I plan to port DOOM II and probably other DOS-era games. This documentation overviews the board's specifications, peripherals, and capabilities. The following topics refer to the software documentation as well.
 
+### [Hackaday community](https://hackaday.io/project/202450-rimer-sbc)
 ### [Firmware repositories](https://github.com/orgs/RimerSBC/repositories)
 
 ## Key Features:
